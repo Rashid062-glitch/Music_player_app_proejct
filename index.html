@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PlayVibe</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="player">
+
+  <!-- Header -->
+  <header class="player-header">
+    <h1>Now Playing</h1>
+  </header>
+
+  <!-- Main Content -->
+  <div class="player-body">
+
+    <!-- Left: Song Info -->
+    <div class="song-card">
+      <img src="cover.jpg" alt="Cover" class="cover">
+      <h2 id="title">Song Name</h2>
+      <p id="artist">Artist Name</p>
+    </div>
+
+    <!-- Right: Playlist -->
+    <div class="playlist-section">
+      <h3>Playlist</h3>
+      <ul id="playlist"></ul>
+    </div>
+
+  </div>
+
+  <!-- Controls -->
+  <div class="controls-section">
+    <div class="time">
+      <span id="currentTime">0:00</span>
+      <div class="progress-container" id="progressContainer">
+        <div class="progress" id="progress"></div>
+      </div>
+      <span id="duration">0:00</span>
+    </div>
+
+    <div class="controls">
+      <button id="prev">⏮</button>
+      <button id="play">▶</button>
+      <button id="next">⏭</button>
+    </div>
+
+    <div class="volume">
+      <span>🔊</span>
+      <input type="range" min="0" max="1" step="0.01" id="volume">
+    </div>
+  </div>
+
+</div>
+
+<audio id="audio"></audio>
+<script src="script.js"></script>
+</body>
+</html>
+
